@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0f0c29">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- Header -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🌍 لوحة المفاتيح المترجمة"
+            android:textColor="#ffffff"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:paddingBottom="6dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="اكتب بالعربية وترجم تلقائياً في أي تطبيق"
+            android:textColor="#aaaacc"
+            android:textSize="14sp"
+            android:gravity="center"
+            android:paddingBottom="24dp" />
+
+        <!-- Status -->
+        <TextView
+            android:id="@+id/statusText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="جاري الفحص..."
+            android:textSize="15sp"
+            android:gravity="center"
+            android:paddingBottom="20dp" />
+
+        <!-- Step 1 -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="الخطوة 1: تفعيل لوحة المفاتيح"
+            android:textColor="#c8c0ff"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:paddingBottom="8dp" />
+
+        <Button
+            android:id="@+id/enableKeyboardBtn"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:text="فتح إعدادات لوحة المفاتيح"
+            android:backgroundTint="#6c63ff"
+            android:layout_marginBottom="20dp" />
+
+        <!-- Step 2 -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="الخطوة 2: اختيار لوحة المفاتيح"
+            android:textColor="#c8c0ff"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:paddingBottom="8dp" />
+
+        <Button
+            android:id="@+id/selectKeyboardBtn"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:text="اختر 'المترجم' كلوحة مفاتيح"
+            android:backgroundTint="#48b9e8"
+            android:layout_marginBottom="20dp" />
+
+        <!-- Step 3: API Key -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="الخطوة 3: مفتاح Anthropic API"
+            android:textColor="#c8c0ff"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:paddingBottom="6dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="احصل على مفتاحك من console.anthropic.com"
+            android:textColor="#888899"
+            android:textSize="12sp"
+            android:paddingBottom="8dp" />
+
+        <EditText
+            android:id="@+id/apiKeyInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="sk-ant-..."
+            android:textColor="#ffffff"
+            android:textColorHint="#555577"
+            android:background="@drawable/input_bg"
+            android:padding="12dp"
+            android:inputType="textPassword"
+            android:fontFamily="monospace"
+            android:textSize="13sp"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Default Language -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="اللغة الافتراضية للترجمة:"
+            android:textColor="#c8c0ff"
+            android:textSize="14sp"
+            android:paddingBottom="6dp" />
+
+        <Spinner
+            android:id="@+id/defaultLanguageSpinner"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:background="@drawable/spinner_bg"
+            android:popupBackground="#252545"
+            android:layout_marginBottom="16dp" />
+
+        <Button
+            android:id="@+id/saveApiKeyBtn"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:text="💾 حفظ الإعدادات"
+            android:backgroundTint="#28c76f"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Instructions -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="📖 طريقة الاستخدام:\n\n1. افتح أي تطبيق (واتساب، تويتر...)\n2. اضغط على حقل الكتابة\n3. ستظهر لوحة المفاتيح المترجمة\n4. اكتب بالعربية في الحقل العلوي\n5. ستظهر الترجمة تلقائياً\n6. اضغط 'إرسال الترجمة' لإدراجها"
+            android:textColor="#9999bb"
+            android:textSize="13sp"
+            android:lineSpacingExtra="4dp"
+            android:background="#1a1a2e"
+            android:padding="14dp"
+            android:layout_marginTop="8dp" />
+
+    </LinearLayout>
+</ScrollView>

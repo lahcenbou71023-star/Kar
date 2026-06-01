@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">المترجم</string>
+    <string name="ime_name">لوحة المفاتيح المترجمة</string>
+    <string name="translation_hint">ستظهر الترجمة هنا تلقائياً...</string>
+    <string name="translating">جاري الترجمة...</string>
+</resources>
